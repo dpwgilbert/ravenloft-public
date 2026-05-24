@@ -142,8 +142,8 @@
     "graph": {
       "source": "github:quartz-community/graph",
       "resolved": "https://github.com/quartz-community/graph.git",
-      "commit": "67ac4993907618a0ea5bd33726f792c572cddbad",
-      "installedAt": "2026-06-02T14:08:29.483Z"
+      "commit": "09bf6b4e2d31646a63f30c3f20dc6b39ade1f943",
+      "installedAt": "2026-05-24T15:23:20.801Z"
     },
     "hard-line-breaks": {
       "source": "github:quartz-community/hard-line-breaks",
@@ -231,8 +231,8 @@
     "search": {
       "source": "github:quartz-community/search",
       "resolved": "https://github.com/quartz-community/search.git",
-      "commit": "e0ebef9f80b23a015a9252d4ab98b889b08dc8b7",
-      "installedAt": "2026-06-02T14:08:29.483Z"
+      "commit": "b6d7e80865d9d487cea67d8966488f5f7e8452fe",
+      "installedAt": "2026-05-24T15:23:20.828Z"
     },
     "spacer": {
       "source": "github:quartz-community/spacer",
