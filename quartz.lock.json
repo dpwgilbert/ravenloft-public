@@ -6,24 +6,18 @@
       "resolved": "https://github.com/quartz-community/alias-redirects.git",
       "commit": "c46bc82fb9c93612902de6ab6880d28d7789b471",
       "installedAt": "2026-06-02T14:08:29.483Z"
-      "commit": "c46bc82fb9c93612902de6ab6880d28d7789b471",
-      "installedAt": "2026-05-24T15:36:16.431Z"
     },
     "article-title": {
       "source": "github:quartz-community/article-title",
       "resolved": "https://github.com/quartz-community/article-title.git",
       "commit": "5c5f7c702c4f56c95cee881d5440ec21a8970ba8",
       "installedAt": "2026-06-02T14:08:29.483Z"
-      "commit": "5c5f7c702c4f56c95cee881d5440ec21a8970ba8",
-      "installedAt": "2026-05-24T15:36:16.464Z"
     },
     "backlinks": {
       "source": "github:quartz-community/backlinks",
       "resolved": "https://github.com/quartz-community/backlinks.git",
       "commit": "51c8954108ec68a0293dc7924af703ae59c78f5a",
       "installedAt": "2026-06-02T14:08:29.483Z"
-      "commit": "51c8954108ec68a0293dc7924af703ae59c78f5a",
-      "installedAt": "2026-05-24T15:36:16.408Z"
     },
     "bases-page": {
       "source": "github:quartz-community/bases-page",
@@ -36,8 +30,6 @@
       "resolved": "https://github.com/quartz-community/breadcrumbs.git",
       "commit": "2f7ec9a7ef80ad5128d18205548f1132a2cf150a",
       "installedAt": "2026-06-02T14:08:29.483Z"
-      "commit": "2f7ec9a7ef80ad5128d18205548f1132a2cf150a",
-      "installedAt": "2026-05-24T15:36:16.467Z"
     },
     "canvas-page": {
       "source": "github:quartz-community/canvas-page",
@@ -50,16 +42,12 @@
       "resolved": "https://github.com/quartz-community/citations.git",
       "commit": "2ad133a123c5b15b7c41d4fb684d422622113081",
       "installedAt": "2026-06-02T14:08:29.483Z"
-      "commit": "2ad133a123c5b15b7c41d4fb684d422622113081",
-      "installedAt": "2026-05-24T15:36:16.430Z"
     },
     "cname": {
       "source": "github:quartz-community/cname",
       "resolved": "https://github.com/quartz-community/cname.git",
       "commit": "ec4c81c91da13a6f6c2cbe1656daf5c14575dab3",
       "installedAt": "2026-06-02T14:08:29.483Z"
-      "commit": "ec4c81c91da13a6f6c2cbe1656daf5c14575dab3",
-      "installedAt": "2026-05-24T15:36:16.443Z"
     },
     "comments": {
       "source": "github:quartz-community/comments",
@@ -72,8 +60,6 @@
       "resolved": "https://github.com/quartz-community/content-index.git",
       "commit": "34621a71940977a6af6b20abd5dc552d81181b6b",
       "installedAt": "2026-06-02T14:08:29.483Z"
-      "commit": "34621a71940977a6af6b20abd5dc552d81181b6b",
-      "installedAt": "2026-05-24T15:36:16.460Z"
     },
     "content-meta": {
       "source": "github:quartz-community/content-meta",
