@@ -172,8 +172,8 @@
     "obsidian-plugin-excalidraw": {
       "source": "github:quartz-community/obsidian-plugin-excalidraw",
       "resolved": "https://github.com/quartz-community/obsidian-plugin-excalidraw.git",
-      "commit": "f337ef077e5253d3d64c991f5cc6a89cdae2df3e",
-      "installedAt": "2026-05-25T02:15:27.473Z"
+      "commit": "5821c07b8976b3ba873f4ed6130810049c819882",
+      "installedAt": "2026-05-25T15:07:58.044Z"
     },
     "obsidian-plugin-ttrpg-tools-maps": {
       "source": "github:quartz-community/obsidian-plugin-ttrpg-tools-maps",
