@@ -50,7 +50,7 @@ image: FabulousRickLandry.png
 token: token-FabulousRickLandry.png
 ---
 
-![[Assets/players/fabulousricklandry.png|400]]
+![[Assets/players/Rick.png|400]]
 
 # Description
 
