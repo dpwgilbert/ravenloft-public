@@ -1,9 +1,9 @@
 ---
 publish: true
 title: Vallaki
-created: 2026-06-15T23:42:59.532-04:00
-modified: 2026-12-01T23:24:12.383-05:00
-published: 2026-12-01T23:24:12.383-05:00
+created: 2026-06-16T03:42:59.532Z
+modified: 2026-12-02T04:24:12.383Z
+published: 2026-12-02T04:24:12.383Z
 tags:
   - Place
 ---
@@ -19,7 +19,6 @@ Residents appear quite happy, with wide smiles everywhere - though the sincerity
 The vast majority of labourers and workers spend their days in and around the stockyard, where they perform trade tasks like producing firewood from lumber and cooping barrels. The area has a very small smithy, which produces nails, horseshoes, and hinges instead of arms or armour. The district is also home to the coffin shop, as well as some of Vallaki's livestock.
 
 ### The Town Square
-
 The central district consists of the town square, the [[Blue Water Inn]], the stables, and the majority of Vallaki's shops.
 
 ### Residents District
@@ -36,15 +35,15 @@ The district is marked by the added land around many of the buildings and the sl
 
 #### The Dusklight Supply Shop
 
-This general store is located in the town square, a few minutes walk from the [[Blue Water Inn]]. It sells a menagerie of basic crafting gear, including rope, candles, torches, lanterns, crowbars and most standard adventuring equipment.
+This general store is located in the town square, a few minutes walk from the [[Blue Water Inn]]. It sells a menagerie of basic crafting gear, including rope, candles, torches, lanterns, crowbars and most standard adventuring equipment. 
 
 #### Thimdul's Armaments
 
-Thimdul's Armaments is a smithy located in the guard district.
+Thimdul's Armaments is a smithy located in the guard district. 
 
 #### Third Eye Potions and Sundries
 
-The local apothecary lives in a tiny shop in the north of the labor district.
+The local apothecary lives in a tiny shop in the north of the labor district. 
 
 #### Yonvich & Sons
 

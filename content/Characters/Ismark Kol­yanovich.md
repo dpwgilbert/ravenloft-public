@@ -3,14 +3,14 @@ publish: true
 aliases:
   - Ismark
 title: Ismark Kol­yanovich
-created: 2026-06-16T09:40:42.787-04:00
-modified: 2026-08-11T15:27:51.220-04:00
-published: 2026-08-11T15:27:51.220-04:00
+created: 2026-06-16T13:40:42.787Z
+modified: 2026-08-11T19:27:51.220Z
+published: 2026-08-11T19:27:51.220Z
 tags:
   - NPC
 ---
 
-Son of [[Characters/Kolyan Indirovich|Kolyan Indirovich]], the burgomaster of the Village of Barovia, and brother to [[Characters/Ireena Kolyana|Ireena]].
+Son of [[Characters/Kolyan Indirovich|Kolyan Indirovich]], the burgomaster of the Village of Barovia, and brother to [[Characters/Ireena Kolyana|Ireena]]. 
 
 The party meets Ismark in the Blood of the Vine tavern, where he requests the party's help, putting them up in the tavern for the night as incentive.
 

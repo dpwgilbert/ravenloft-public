@@ -9,7 +9,7 @@ modified: 2026-06-02T03:32:50.125-04:00
 published: 2026-06-02T03:32:50.125-04:00
 tags:
   - Category/Player
-socialImage: Specimen-88.jpeg
+socialImage: Assets/players/specimen-88.jpeg
 Player: Blake
 Role: Player
 Race:
@@ -45,16 +45,16 @@ image: Specimen-88.jpeg
 token: token-Specimen-88.png
 ---
 
+
 ![[Assets/players/specimen-88.jpeg|400]]
 
 # Description
 
-As a product of grotesque experiments, 88 has no memory of his past and is seeking absolution for the atrocities performed on his body and mind. The time spend in cells and cages has left him forever traumatized against small spaces.
+As a product of grotesque experiments, 88 has no memory of his past and is seeking absolution for the atrocities performed on his body and mind. The time spend in cells and cages has left him forever traumatized against small spaces. 
 
 All that is certain is the answers lie somewhere in Borovia. After being cast aside as a failed result survival became the primary focus running in whatever wild packs he could, for a time.
 
 ### Phobia
-
 Claustrophobia (Confined Spaces)
 
 ## A Path Chosen
@@ -74,3 +74,5 @@ Specimen 88 has chosen the [Path of the Beast](https://www.dndbeyond.com/classes
 - [[Jerry Rig]]
 
 ## Enemies
+
+

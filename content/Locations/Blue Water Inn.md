@@ -1,9 +1,9 @@
 ---
 publish: true
 title: Blue Water Inn
-created: 2026-10-06T08:21:45.218-04:00
-modified: 2026-11-06T09:01:19.134-05:00
-published: 2026-11-06T09:01:19.134-05:00
+created: 2026-10-06T12:21:45.218Z
+modified: 2026-11-06T14:01:19.134Z
+published: 2026-11-06T14:01:19.134Z
 tags:
   - Place
 ---

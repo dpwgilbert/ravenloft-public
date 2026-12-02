@@ -1,9 +1,9 @@
 ---
 publish: true
 title: Fabulous Mystical Prophecies
-created: 2026-06-04T15:06:29.550-04:00
-modified: 2026-08-05T20:38:34.351-04:00
-published: 2026-08-05T20:38:34.351-04:00
+created: 2026-06-04T19:06:29.550Z
+modified: 2026-08-06T00:38:34.351Z
+published: 2026-08-06T00:38:34.351Z
 tags:
   - Category/Group
 socialImage: Template_Group_Placeholder.png
@@ -26,6 +26,7 @@ permalink:
 ---
 
 ![[Assets/fmplogo.png|400]]
+
 
 # People
 
@@ -145,3 +146,4 @@ Romance! Magic! Danger!\
 POSSIBLY DEATH!”
 
 Attendance was never better, with their next act ahead – Daggerford!
+

@@ -3,9 +3,9 @@ publish: true
 aliases:
   - Walter
 title: Walter Durst
-created: 2026-06-16T08:35:11.324-04:00
-modified: 2026-08-05T20:37:21.590-04:00
-published: 2026-08-05T20:37:21.590-04:00
+created: 2026-06-16T12:35:11.324Z
+modified: 2026-08-06T00:37:21.590Z
+published: 2026-08-06T00:37:21.590Z
 tags:
   - NPC
 ---

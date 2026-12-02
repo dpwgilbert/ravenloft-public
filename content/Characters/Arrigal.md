@@ -1,9 +1,9 @@
 ---
 publish: true
 title: Arrigal
-created: 2026-06-04T17:37:53.962-04:00
-modified: 2026-10-06T08:25:36.331-04:00
-published: 2026-10-06T08:25:36.331-04:00
+created: 2026-06-04T21:37:53.962Z
+modified: 2026-10-06T12:25:36.331Z
+published: 2026-10-06T12:25:36.331Z
 tags:
   - NPC
   - Vistani

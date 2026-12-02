@@ -1,9 +1,9 @@
 ---
 publish: true
 title: Ludo
-created: 2026-10-06T08:44:35.121-04:00
-modified: 2026-11-07T21:30:26.077-05:00
-published: 2026-11-07T21:30:26.077-05:00
+created: 2026-10-06T12:44:35.121Z
+modified: 2026-11-08T02:30:26.077Z
+published: 2026-11-08T02:30:26.077Z
 tags:
   - NPC
 aliases:

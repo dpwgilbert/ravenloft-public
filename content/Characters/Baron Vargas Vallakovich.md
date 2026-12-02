@@ -1,9 +1,9 @@
 ---
 publish: true
 title: Baron Vargas Vallakovich
-created: 2026-06-15T23:41:47.574-04:00
-modified: 2026-06-16T00:23:15.825-04:00
-published: 2026-06-16T00:23:15.825-04:00
+created: 2026-06-16T03:41:47.574Z
+modified: 2026-06-16T04:23:15.825Z
+published: 2026-06-16T04:23:15.825Z
 tags:
   - NPC
 ---

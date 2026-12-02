@@ -1,9 +1,9 @@
 ---
 publish: true
 title: Tser Pool Encampment
-created: 2026-10-06T07:51:29.377-04:00
-modified: 2026-10-06T08:21:45.218-04:00
-published: 2026-10-06T08:21:45.218-04:00
+created: 2026-10-06T11:51:29.377Z
+modified: 2026-10-06T12:21:45.218Z
+published: 2026-10-06T12:21:45.218Z
 tags:
   - Place
 ---

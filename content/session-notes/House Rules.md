@@ -2,18 +2,19 @@
 publish: true
 title: House Rules
 created: 2026-04-20
-modified: 2026-08-03T22:23:03.772-04:00
+modified: 2026-08-04T02:23:03.772Z
 published: 2026-04-20
 tags:
   - journal
 date: 2026-04-20
 ---
 
+
 # General
 
 - Drinking a healing potion as an action applies the maximum possible healing.
 - Crying is a free action
-- If rolling for hit points when levelling up, you can re-roll on the _first_ 1.
+- If rolling for hit points when levelling up, you can re-roll on the *first* 1.
 - Death saving throws are known only to the DM (Use **/sr d20** from within Roll20)
 
 # Homebrew Spell Effects
@@ -63,16 +64,14 @@ If you think a certain phobia would be particularly difficult to portray or if y
 | 18  | Pedophobia       | Children               |
 | 19  | Pryophobia       | Fire                   |
 | 20  | Zoophobia        | Animals                |
-
 ## Roleplaying Phobias
 
-If you want to add combat mechanics to help roleplay your character's phobia, feel free to use either of these options in the game.
+If you want to add combat mechanics to help roleplay your character's phobia, feel free to use either of these options in the game. 
 
-> [!note]
+> [!note] 
 > The aim of these rules is to aid in roleplay, not put your character at an unwanted disadvantage in combat. As such, they are _entirely optional_.
 
 When faced with a trigger for your phobia, roll a d20.
-
 - Initial roll is a DC15 save
 - On a success, the DC for your next check is reduced by 1.
 - When your DC reaches 0, you permanently overcome your phobia.
@@ -80,21 +79,17 @@ When faced with a trigger for your phobia, roll a d20.
 ### Option 1: Act with Trepidation
 
 #### On a Failure
-
 - Make the attack at disadvantage
 
 #### On a Success
-
 - Make the attack normally
 
 ### Option 2: Afraid to Act
 
 #### On a Failure
-
 - Make no attack
 
 #### On a Success
-
 - Make the attack at disadvantage
 - When your DC reaches 10, you [[#Option 1 Act with Trepidation|Act with Trepidation]].
 

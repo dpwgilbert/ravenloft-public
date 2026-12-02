@@ -3,9 +3,9 @@ publish: true
 aliases:
   - Ernst
 title: Ernst
-created: 2026-06-30T08:01:17.386-04:00
-modified: 2026-12-02T09:11:07.123-05:00
-published: 2026-12-02T09:11:07.123-05:00
+created: 2026-06-30T12:01:17.386Z
+modified: 2026-12-02T14:11:07.123Z
+published: 2026-12-02T14:11:07.123Z
 tags:
   - NPC
 ---

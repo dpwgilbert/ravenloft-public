@@ -1,9 +1,9 @@
 ---
 publish: true
 title: Freek
-created: 2026-10-20T11:24:01.749-04:00
-modified: 2026-11-07T21:30:34.915-05:00
-published: 2026-11-07T21:30:34.915-05:00
+created: 2026-10-20T15:24:01.749Z
+modified: 2026-11-08T02:30:34.915Z
+published: 2026-11-08T02:30:34.915Z
 tags:
   - NPC
 aliases:
