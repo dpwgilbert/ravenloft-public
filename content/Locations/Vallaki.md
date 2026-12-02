@@ -2,8 +2,8 @@
 publish: true
 title: Vallaki
 created: 2026-06-15T23:42:59.532-04:00
-modified: 2026-11-06T09:21:07.350-05:00
-published: 2026-11-06T09:21:07.350-05:00
+modified: 2026-12-01T23:24:12.383-05:00
+published: 2026-12-01T23:24:12.383-05:00
 tags:
   - Place
 ---
@@ -26,6 +26,12 @@ The central district consists of the town square, the [[Blue Water Inn]], the st
 
 While Vallakians technically have homes all around the town, most settle into the western quarter. The area is crowded and the land beyond the houses, closest to the walls, is made up of livestock pens and minor farmland. While larger farms exist beyond the walls, Vallakians prefer to work within the safety of their gates and vie for jobs at those fields. In addition, the bulk of these residential Vallakians flock to [[St. Andral's Church]] near the western gate, which is one of the largest buildings in town.
 
+### North District
+
+The northern district is home to Vallaki's middle to upper-class residents. While there are only a handful of noble families in the town, other successful business owners and financially comfortable households make their homes to the north.
+
+The district is marked by the added land around many of the buildings and the slightly wider roads. The most notable residence in the north district is Wachterhaus.
+
 ## Shops
 
 #### The Dusklight Supply Shop
@@ -47,3 +53,7 @@ The bookshop is located in the town square.
 #### Selkovsky Sewing
 
 In addition to a collection of smaller workshops in the labor district, their main shop is located in the town square.
+
+#### Coffin Shop
+
+Located in the Labour District, this shop creates - you guessed it - coffins. Everyone visits here eventually.

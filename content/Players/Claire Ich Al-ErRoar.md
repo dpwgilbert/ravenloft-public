@@ -50,7 +50,7 @@ image: ClaireIchAlErRoar.jpeg
 token: token-ClaireIchAlErRoar.png
 ---
 
-![[Assets/players/ClaireIchAlErRoar.jpeg|300]]
+![[Assets/players/ClaireBallgown.png|400]]
 
 # Description
 
