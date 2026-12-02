@@ -2,11 +2,8 @@
 publish: true
 title: House Rules
 created: 2026-04-20
-modified: 2026-08-04T02:23:03.772Z
-published: 2026-04-20
 tags:
   - journal
-date: 2026-04-20
 ---
 
 

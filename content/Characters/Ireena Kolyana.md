@@ -4,8 +4,6 @@ aliases:
   - Ireena
 title: Ireena Kolyana
 created: 2026-06-16T12:48:22.639Z
-modified: 2026-08-11T19:30:58.968Z
-published: 2026-08-11T19:30:58.968Z
 tags:
   - NPC
 ---

@@ -2,8 +2,6 @@
 publish: true
 title: Gustav Durst
 created: 2026-06-30T03:41:53.172Z
-modified: 2026-08-06T00:37:21.588Z
-published: 2026-08-06T00:37:21.588Z
 tags:
   - NPC
 ---

@@ -2,8 +2,6 @@
 publish: true
 title: Vistani
 created: 2026-06-04T21:37:53.962Z
-modified: 2026-10-06T11:54:48.282Z
-published: 2026-10-06T11:54:48.282Z
 ---
 
 The Vistani (singular: Vistana) are wanderers, traveling about in horse-drawn, barrel-topped wagons, which they build themselves. Compared to Barovians, they are flamboyant, dressing in bright clothes and laughing often.

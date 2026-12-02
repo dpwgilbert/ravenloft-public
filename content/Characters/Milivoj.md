@@ -2,11 +2,8 @@
 publish: true
 title: Milivoj
 created: 2026-11-08T02:30:04.335Z
-modified: 2026-11-20T21:31:29.520Z
-published: 2026-11-20T21:31:29.520Z
 tags:
   - NPC
-aliases:
 ---
 
 Teenage boy, found sick at the [[St. Andral's Orphanage]] in [[Vallaki]], having fallen into a feverish coma.

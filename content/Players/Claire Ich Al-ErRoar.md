@@ -5,49 +5,9 @@ aliases:
   - Claire
 title: Claire Ich Al-ErRoar
 created: 2026-05-22T09:55:45.055-04:00
-modified: 2026-06-02T03:51:00.825-04:00
-published: 2026-06-02T03:51:00.825-04:00
 tags:
   - Category/Player
 socialImage: claireichalerroar.jpeg
-Player: Al
-Role: Player
-Race:
-  - Tiefling
-Class:
-  - Cleric
-Subclass: Apocalypse Domain
-level: 3
-hp: 11
-max_hp: 11
-ac: 15
-modifier: 2
-pasperc: 16
-darkvision: 60
-Status: Active
-Languages:
-  - Common
-  - Draconic
-  - Elvish
-Resistances:
-  - Necrotic
-Immunity:
-group_standing: Member
-char_phobia: Astraphobia (Thunderstorms)
-char_race: Tiefling
-char_gender: Female
-char_status: Alive
-char_age: Adult
-Connected_Groups:
-  - "[[FMPc]]"
-allies:
-  - Fabulous Rick Landry
-  - Kexik
-  - Palmer A. Neean
-  - Zavran Moonshadow
-obsidianUIMode: preview
-image: ClaireIchAlErRoar.jpeg
-token: token-ClaireIchAlErRoar.png
 ---
 
 ![[Assets/players/ClaireBallgown.png|400]]

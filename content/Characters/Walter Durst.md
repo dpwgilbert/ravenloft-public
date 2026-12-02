@@ -4,8 +4,6 @@ aliases:
   - Walter
 title: Walter Durst
 created: 2026-06-16T12:35:11.324Z
-modified: 2026-08-06T00:37:21.590Z
-published: 2026-08-06T00:37:21.590Z
 tags:
   - NPC
 ---

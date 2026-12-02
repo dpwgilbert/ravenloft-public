@@ -5,46 +5,9 @@ aliases:
   - Jerry
 title: Jerry Rig
 created: 2026-06-02T07:32:44.301Z
-modified: 2026-08-06T00:32:46.327Z
-published: 2026-08-06T00:32:46.327Z
 tags:
   - Category/Player
 socialImage: Assets/players/JerryRig.png
-Player: Paul
-Role: Player
-Race:
-  - Gnome
-Class:
-  - Artificer
-Subclass: Reanimator
-level: 3
-hp: 11
-max_hp: 11
-ac: 13
-modifier: 2
-pasperc: 11
-darkvision: 60
-Status: Active
-Languages:
-  - Common
-  - Common Sign Language
-  - Gnomish
-Resistances:
-Immunity:
-group_standing:
-char_race: Gnome
-char_gender: Male
-char_status: Alive
-char_age: Adult
-char_phobia: Acrophobia (Heights)
-allies:
-  - Claire Ich Al-ErRoar
-  - Fabulous Rick Landry
-  - Zavran Moonshadow
-  - Kexik
-obsidianUIMode: preview
-image: JerryRig.png
-token: token-JerryRig.png
 ---
 
 

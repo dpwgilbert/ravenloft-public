@@ -4,8 +4,6 @@ aliases:
   - Ernst
 title: Ernst
 created: 2026-06-30T12:01:17.386Z
-modified: 2026-12-02T14:11:07.123Z
-published: 2026-12-02T14:11:07.123Z
 tags:
   - NPC
 ---

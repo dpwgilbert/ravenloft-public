@@ -4,16 +4,6 @@ aliases:
   - Short Supply
 title: Short Supply
 created: 2026-06-04T19:06:29.555Z
-modified: 2026-07-30T17:45:52.097Z
-published: 2026-07-30T17:45:52.097Z
-banner: content/assets/banners/group-of-characters-standing-by-a-camp-fire-image_2874370.png
-banner-display: cover
-banner-height: 350
-banner-x: 50
-banner-y: 45
-pixel-banner-flag-color: bee
-banner-fade: -20
-banner-radius: 0
 ---
 
 

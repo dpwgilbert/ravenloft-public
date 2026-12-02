@@ -2,8 +2,6 @@
 publish: true
 title: Vallaki
 created: 2026-06-16T03:42:59.532Z
-modified: 2026-12-02T04:24:12.383Z
-published: 2026-12-02T04:24:12.383Z
 tags:
   - Place
 ---

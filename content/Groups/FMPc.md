@@ -2,27 +2,9 @@
 publish: true
 title: Fabulous Mystical Prophecies
 created: 2026-06-04T19:06:29.550Z
-modified: 2026-08-06T00:38:34.351Z
-published: 2026-08-06T00:38:34.351Z
 tags:
   - Category/Group
 socialImage: Template_Group_Placeholder.png
-draft: false
-MyContainer:
-  - "[[Barovia|Barovia]]"
-MyCategory: Artisan Guild
-image: ../assets/FMPlogo.png
-obsidianUIMode: preview
-members:
-  - Fabulous Rick Landry
-  - Zavran Moonshadow
-  - Claire Ich Al-ErRoar
-initiates:
-  - Kexik
-faction: Fabulous Mystical Prophecies
-primary_contact:
-  - Fabulous Rick Landry
-permalink:
 ---
 
 ![[Assets/fmplogo.png|400]]

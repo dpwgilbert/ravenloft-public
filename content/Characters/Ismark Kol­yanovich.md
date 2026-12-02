@@ -4,8 +4,6 @@ aliases:
   - Ismark
 title: Ismark Kol­yanovich
 created: 2026-06-16T13:40:42.787Z
-modified: 2026-08-11T19:27:51.220Z
-published: 2026-08-11T19:27:51.220Z
 tags:
   - NPC
 ---
