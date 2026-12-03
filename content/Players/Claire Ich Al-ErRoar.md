@@ -7,7 +7,7 @@ title: Claire Ich Al-ErRoar
 created: 2026-05-22T09:55:45.055-04:00
 tags:
   - Category/Player
-socialImage: claireichalerroar.jpeg
+socialImage: Claireballroom.png
 ---
 
 ![[Assets/players/ClaireBallgown.png|400]]
