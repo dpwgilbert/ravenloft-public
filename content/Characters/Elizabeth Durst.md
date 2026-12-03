@@ -1,10 +1,12 @@
 ---
 publish: true
 title: Elizabeth Durst
+created: 2026-12-03T03:19:13.133Z
 tags:
   - NPC
 ---
-Mother of [[Rose Durst|Rose]] and [[Thorn Durst|Thorn]]. Wife of  [[content/Characters/Gustav Durst]].  Said by the children to be fighting monsters in the basement.
+
+Mother of [[Rose Durst|Rose]] and [[Thorn Durst|Thorn]]. Wife of  [[Characters/Gustav Durst]].  Said by the children to be fighting monsters in the basement.
 
 A letter from Mrs. Elizabeth Durst to a Mrs. Petrovna outlined how sacrificing an "innocent" to a planned ceremony may wield "better results".
 

@@ -1,9 +1,11 @@
 ---
 publish: true
 title: Vallaki
+created: 2026-12-03T03:19:13.150Z
 tags:
   - Place
 ---
+
 A bustling town led by [[Baron Vargas Vallakovich]].
 
 Residents appear quite happy, with wide smiles everywhere - though the sincerity of the smiles is in question.

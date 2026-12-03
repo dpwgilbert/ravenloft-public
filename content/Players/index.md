@@ -1,17 +1,11 @@
 ---
-title: Short Supply
 publish: true
-banner: content/assets/banners/group-of-characters-standing-by-a-camp-fire-image_2874370.png
-banner-display: cover
-banner-height: 350
-banner-x: 50
-banner-y: 45
-pixel-banner-flag-color: bee
-banner-fade: -20
-banner-radius: 0
 aliases:
   - Short Supply
+title: Short Supply
+created: 2026-12-03T03:19:13.155Z
 ---
+
 
 ```base
 properties:
