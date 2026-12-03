@@ -1,7 +1,7 @@
 ---
 publish: true
 title: Gertruda
-created: 2026-07-29T02:24:16.442Z
+created: 2026-09-22T13:15:08.602Z
 tags:
   - NPC
 ---

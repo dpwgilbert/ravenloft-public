@@ -1,7 +1,7 @@
 ---
 publish: true
 title: Myrtle
-created: 2026-10-20T15:24:42.814Z
+created: 2026-11-08T02:30:04.335Z
 tags:
   - NPC
 ---

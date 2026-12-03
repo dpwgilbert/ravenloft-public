@@ -4,7 +4,7 @@ aliases:
   - Paul
   - Jerry
 title: Jerry Rig
-created: 2026-06-02T07:32:44.301Z
+created: 2026-08-06T00:32:46.327Z
 tags:
   - Category/Player
 socialImage: Assets/players/JerryRig.png

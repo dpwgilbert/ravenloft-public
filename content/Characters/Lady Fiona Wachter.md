@@ -1,7 +1,7 @@
 ---
 publish: true
 title: Lady Fiona Wachter
-created: 2026-06-16T04:23:15.825Z
+created: 2026-12-02T13:59:21.457Z
 tags:
   - NPC
 ---

@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Short Supply
 title: Short Supply
-created: 2026-06-04T19:06:29.555Z
+created: 2026-07-30T17:45:52.097Z
 ---
 
 

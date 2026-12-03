@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Rose
 title: Rosavalda (Rose) Durst
-created: 2026-06-16T04:23:15.825Z
+created: 2026-07-14T15:00:51.918Z
 tags:
   - NPC
 ---

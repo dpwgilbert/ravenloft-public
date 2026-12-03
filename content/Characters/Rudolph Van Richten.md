@@ -1,7 +1,7 @@
 ---
 publish: true
 title: Rudolph Van Richten
-created: 2026-07-29T02:24:16.442Z
+created: 2026-10-09T13:02:42.818Z
 tags:
   - NPC
 ---

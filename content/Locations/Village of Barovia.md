@@ -1,7 +1,7 @@
 ---
 publish: true
 title: Village of Barovia
-created: 2026-06-16T04:22:01.163Z
+created: 2026-08-11T19:14:28.646Z
 tags:
   - Place
 ---

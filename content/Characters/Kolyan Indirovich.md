@@ -1,7 +1,7 @@
 ---
 publish: true
 title: Kolyan Indirovich
-created: 2026-06-16T04:23:15.825Z
+created: 2026-06-16T12:53:05.194Z
 tags:
   - NPC
 ---

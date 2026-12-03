@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Strahd
 title: Strahd Von Zarovich
-created: 2026-06-16T04:25:45.753Z
+created: 2026-06-30T12:01:17.386Z
 tags:
   - NPC
 ---

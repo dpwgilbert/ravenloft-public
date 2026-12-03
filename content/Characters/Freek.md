@@ -1,7 +1,7 @@
 ---
 publish: true
 title: Freek
-created: 2026-10-20T15:24:01.749Z
+created: 2026-11-08T02:30:34.915Z
 tags:
   - NPC
 ---

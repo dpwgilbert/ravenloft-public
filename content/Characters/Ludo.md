@@ -1,7 +1,7 @@
 ---
 publish: true
 title: Ludo
-created: 2026-10-06T12:44:35.121Z
+created: 2026-11-08T02:30:26.077Z
 tags:
   - NPC
 ---
