@@ -9,6 +9,7 @@ tags:
 ---
 
 
+
 Priest for [[St. Andral's Church]] in [[Vallaki]]. 
 
 Accepted [[Characters/Ireena Kolyana|Ireena Kolyana]] into his protection and sought help recovering the Bones of St. Andral, which consecrated the church against [[Characters/Strahd Von Zarovich|Strahd]]. 

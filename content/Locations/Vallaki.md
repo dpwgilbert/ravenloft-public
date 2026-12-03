@@ -7,6 +7,7 @@ tags:
 ---
 
 
+
 A bustling town led by [[Baron Vargas Vallakovich]].
 
 Residents appear quite happy, with wide smiles everywhere - though the sincerity of the smiles is in question.

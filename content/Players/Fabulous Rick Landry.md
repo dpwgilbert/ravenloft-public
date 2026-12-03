@@ -11,6 +11,7 @@ socialImage: Assets/players/fabulousricklandry.png
 ---
 
 
+
 ![[Assets/players/Rick.png|400]]
 
 # Description

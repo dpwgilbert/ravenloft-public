@@ -11,6 +11,7 @@ socialImage: Assets/players/specimen-88.jpeg
 ---
 
 
+
 ![[Assets/players/specimen-88.jpeg|400]]
 
 # Description

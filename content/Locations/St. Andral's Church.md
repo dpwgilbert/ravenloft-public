@@ -7,4 +7,5 @@ tags:
 ---
 
 
+
 A church in [[Vallaki]] which [[Characters/Ireena Kolyana|Ireena]] has heard to be a safe haven from [[Characters/Strahd Von Zarovich|Strahd Von Zarovich]]. 

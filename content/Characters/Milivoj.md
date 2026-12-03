@@ -7,6 +7,7 @@ tags:
 ---
 
 
+
 Teenage boy, found sick at the [[St. Andral's Orphanage]] in [[Vallaki]], having fallen into a feverish coma.
 
 Upon the defeat of [[Characters/Felix|Felix]]'s demon, Milivoj awoke, free of illness.

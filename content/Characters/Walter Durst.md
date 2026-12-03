@@ -9,6 +9,7 @@ tags:
 ---
 
 
+
 The infant brother of [[Rose Durst|Rose]] and [[Thorn Durst|Thorn]] was left alone in his crib while his siblings fled the house while their parents battled a monster in the basement.
 
 A letter from [[Characters/Strahd Von Zarovich]] implies that Walter is a bastard.

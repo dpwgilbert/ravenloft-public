@@ -5,6 +5,7 @@ created: 2026-12-03T03:19:13.145Z
 ---
 
 
+
 The Vistani (singular: Vistana) are wanderers, traveling about in horse-drawn, barrel-topped wagons, which they build themselves. Compared to Barovians, they are flamboyant, dressing in bright clothes and laughing often.
 
 Each family or clan of Vistani is its own little gerontocracy, with the oldest member ruling the roost. This elder carries the bulk of the responsibility for enforcing traditions, settling disputes, setting the course for the group’s travels, and preserving the Vistani way of life. Vistani elders make all the important decisions, but whether by choice or because of their age, tend to speak in cryptic, flowing riddles.

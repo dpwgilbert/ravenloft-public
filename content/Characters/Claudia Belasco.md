@@ -7,6 +7,7 @@ tags:
 ---
 
 
+
 Headmistress of [[St. Andral's Orphanage]]. 
 
 Agrees to take in [[Ludo]], [[Characters/Myrtle|Myrtle]], and [[Characters/Freek|Freek]] - the children rescued from the [[Old Bonegrinder]] mill.

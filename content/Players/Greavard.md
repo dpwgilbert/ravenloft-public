@@ -7,6 +7,7 @@ tags:
 ---
 
 
+
 ![[Assets/players/Graveard.png|400]]
 
 Recently reanimated best bud of [[Jerry Rig]].
