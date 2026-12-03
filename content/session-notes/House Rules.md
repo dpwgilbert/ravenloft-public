@@ -1,5 +1,4 @@
 ---
-publish: true
 title: House Rules
 created: 2026-04-20
 tags:

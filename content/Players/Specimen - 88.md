@@ -1,17 +1,51 @@
 ---
+title: Specimen - 88
 publish: true
 aliases:
   - Blake
   - "88"
-title: Specimen - 88
 created: 2026-05-29T08:51:00.328-04:00
+modified: 2026-06-02T03:32:50.125-04:00
+published: 2026-06-02T03:32:50.125-04:00
 tags:
   - Category/Player
-socialImage: Assets/players/specimen-88.jpeg
+socialImage: Specimen-88.jpeg
+Player: Blake
+Role: Player
+Race:
+  - Goliath
+Class:
+  - Barbarian
+Subclass: Path of the Beast
+level: 1
+hp: 14
+max_hp: 14
+ac: 14
+modifier: 2
+pasperc: 12
+darkvision: 60
+Status: Active
+Languages:
+  - Common
+  - Elvish
+  - Giant
+Resistances:
+  - Necrotic
+Immunity:
+group_standing:
+char_race: Goliath
+char_gender: Male
+char_status: Alive
+char_age: Adult
+char_phobia: Claustrophobia (Confined Spaces)
+Connected_Groups:
+allies:
+obsidianUIMode: preview
+image: Specimen-88.jpeg
+token: token-Specimen-88.png
 ---
 
-
-![[Assets/players/specimen-88.jpeg|400]]
+![[specimen-88.jpeg|400]]
 
 # Description
 

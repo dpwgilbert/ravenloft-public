@@ -1,11 +1,9 @@
 ---
 publish: true
-aliases:
-  - Strahd
 title: Strahd Von Zarovich
-created: 2026-06-30T12:01:17.386Z
 tags:
   - NPC
+aliases:
+  - Strahd
 ---
-
 Sent a letter found in the Durst House rebuking the request for him to "save [them] from [their] wretchedness"

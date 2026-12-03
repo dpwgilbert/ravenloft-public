@@ -263,7 +263,9 @@ plugins:
     enabled: true
     options:
       theme: "its-theme.ttrpg-wotc"
-      mode: "both"
+      mode: both
+      themeFonts: true
+    order: 10
 layout:
   groups:
     toolbar:

@@ -1,15 +1,13 @@
 ---
 publish: true
-aliases:
-  - Ireena
 title: Ireena Kolyana
-created: 2026-08-11T19:30:58.968Z
 tags:
   - NPC
+aliases:
+  - Ireena
 ---
+Daughter of [[content/Characters/Kolyan Indirovich|Kolyan Indirovich]], and sister to [[Ismark Kol­yanovich|Ismark]].
 
-Daughter of [[Characters/Kolyan Indirovich|Kolyan Indirovich]], and sister to [[Ismark Kol­yanovich|Ismark]].
-
-Twice bitten by [[Characters/Strahd Von Zarovich|Strahd]], who is in pursuit of her for unknown reasons.
+Twice bitten by [[content/Characters/Strahd Von Zarovich|Strahd]], who is in pursuit of her for unknown reasons.
 
 To be escorted to [[Vallaki]] by the party to get her further from Strahd.
