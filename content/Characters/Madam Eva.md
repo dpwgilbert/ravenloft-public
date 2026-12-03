@@ -7,6 +7,7 @@ tags:
   - Vistani
 ---
 
+
 An elderly woman who came to [[Claire Ich Al-ErRoar|Claire]] and the rest of [[Players/index|Short Supply]] in their dreams, beaconing them to visit her at the [[Tser Pool Encampment]].
 
 She is the elder for a group of [[Groups/Vistani|Vistani]] who make the encampment their home.

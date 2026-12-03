@@ -6,4 +6,5 @@ tags:
   - Place
 ---
 
+
 Town led by  [[Characters/Kolyan Indirovich|Kolyan Indirovich]], recently beset upon by vampyr.

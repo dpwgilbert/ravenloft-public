@@ -8,6 +8,7 @@ tags:
   - NPC
 ---
 
+
 Son of [[Characters/Kolyan Indirovich|Kolyan Indirovich]], the burgomaster of the Village of Barovia, and brother to [[Characters/Ireena Kolyana|Ireena]]. 
 
 The party meets Ismark in the Blood of the Vine tavern, where he requests the party's help, putting them up in the tavern for the night as incentive.

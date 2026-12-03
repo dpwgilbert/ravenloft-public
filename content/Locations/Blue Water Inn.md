@@ -6,4 +6,5 @@ tags:
   - Place
 ---
 
+
 An inn found in the town of [[Vallaki]].

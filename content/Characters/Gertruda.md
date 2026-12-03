@@ -6,6 +6,7 @@ tags:
   - NPC
 ---
 
+
 Twenty-one year old woman who disappeared from the [[Village of Barovia]], as reported by her distraught mother.
 
 Described as looking much like her mother, but younger (and not as disheveled). 
