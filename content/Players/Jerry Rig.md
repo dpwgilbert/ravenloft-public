@@ -1,25 +1,13 @@
 ---
-<<<<<<< HEAD
-=======
 title: Jerry Rig
->>>>>>> 7ce64550 (sync changes)
 publish: true
 aliases:
   - Paul
   - Jerry
-<<<<<<< HEAD
-title: Jerry Rig
 created: 2026-08-06T00:32:46.327Z
 tags:
   - Category/Player
 socialImage: Assets/players/JerryRig.png
----
-
-
-![[Assets/players/JerryRig.png|400]]
-=======
-tags:
-  - Category/Player
 Player: Paul
 Role: Player
 Race:
@@ -58,7 +46,6 @@ token: token-JerryRig.png
 ---
 
 ![[JerryRig.png|400]]
->>>>>>> 7ce64550 (sync changes)
 
 # Description
 
@@ -87,11 +74,7 @@ Fast forward to the night in the barn where [[Zavran Moonshadow|Zavran]] busted 
   
 After being brought into the fold, Jerry managed to set up a set of wires to tap into the cracks of lightning being spewed as a result of [[Kexik]]'s nightmares, Jerry finally did it! He powered his life battery!
 
-<<<<<<< HEAD
 Realizing the irony of tapping a paladin to raise the dead, and feeling indebted to the crew Jerry has vowed that he and his newly reanimated best bud [[Greavard]] will fight for [[Players/index|Short Supply]] to the bitter end.
-=======
-Realizing the irony of tapping a paladin to raise the dead, and feeling indebted to the crew Jerry has vowed that he and his newly reanimated best bud [[Greavard]] will fight for [[content/Players/index|Short Supply]] to the bitter end.
->>>>>>> 7ce64550 (sync changes)
 
 Jerry has chosen to become a [Reanimator](https://www.dndbeyond.com/classes/2656866-artificer#Reanimator)
 

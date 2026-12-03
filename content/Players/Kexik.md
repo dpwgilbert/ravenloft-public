@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 publish: true
 aliases:
   - Janes
@@ -8,21 +7,6 @@ created: 2026-05-29T08:50:56.444-04:00
 tags:
   - Category/Player
 socialImage: Assets/players/Kexik.jpg
----
-
-
-![[Assets/players/Kexik.jpg|400]]
-=======
-title: Kexik
-publish: true
-aliases:
-  - Janes
-created: 2026-05-29T08:50:56.444-04:00
-modified: 2026-06-02T03:32:38.377-04:00
-published: 2026-06-02T03:32:38.377-04:00
-tags:
-  - Category/Player
-socialImage: Kexik.jpg
 Player: Janes
 Role: Player
 Race:
@@ -64,7 +48,6 @@ token: token-Kexik.png
 ---
 
 ![[Kexik.jpg|400]]
->>>>>>> 7ce64550 (sync changes)
 
 # Description
 
