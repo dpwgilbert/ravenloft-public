@@ -72,11 +72,8 @@ import {
 import { collectPluginConfigWarnings, printPluginConfigWarnings } from "./option-validation"
 import { componentRegistry, RegisteredComponent } from "../../components/registry"
 import { frameRegistry } from "../../components/frames/registry"
-<<<<<<< HEAD
-=======
 import { OrderItem, constraintList, normalizePluginName, orderPlugins } from "./plugin-order"
 import { resolveExtends } from "./config-extends"
->>>>>>> 9d7f740dee199784159d1bc26a7095cd2ad41600
 import { setSlugOptions } from "../../util/path"
 import { getCondition, getAllConditionNames } from "./conditions"
 import {
